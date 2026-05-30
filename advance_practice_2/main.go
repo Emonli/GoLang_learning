@@ -13,7 +13,8 @@ func main() {
 
 	// map
 	var myMap map[string]int16 = make(map[string]int16)
-
+		
+	var free_arr []int
 	fmt.Println(int_arr[0])
 	fmt.Println(int_arr[1:3])
 	fmt.Println(int_arr_2[1:3])
@@ -24,4 +25,18 @@ func main() {
 	fmt.Printf("the length is %v with capacity %v\n", len(int_arr_2), cap(int_arr_2))
 
 	fmt.Println(myMap)
+	for i := 0; i < 10; i++ {
+		free_arr = append(free_arr, i+1)
+	}
+	fmt.Println(free_arr[0:10])
+	var i int16 = 0
+	var counter int16 = 0
+
+	for i<10{
+		if free_arr[i]%2 == 0{
+			counter ++	
+		}
+		i++
+	}
+	fmt.Printf("ther are %v even numbers in array\n", counter)
 }
